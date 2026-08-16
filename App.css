@@ -1,0 +1,57 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#050816;
+  color:white;
+  font-family:Arial, sans-serif;
+}
+
+.hero{
+  height:100vh;
+  position:relative;
+}
+
+canvas{
+  height:100vh !important;
+  width:100vw !important;
+}
+
+.overlay{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  text-align:center;
+}
+
+.overlay h1{
+  font-size:5rem;
+  color:cyan;
+}
+
+.overlay p{
+  margin:20px 0;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  background:cyan;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+section{
+  min-height:60vh;
+  padding:80px;
+  text-align:center;
+}
+
+section h2{
+  color:cyan;
+  margin-bottom:20px;
+}
